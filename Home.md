@@ -9,6 +9,8 @@ The implementation of NSGA-II [1] with Python:
 
 * https://github.com/ChengHust/NSGA-II
 * https://github.com/haris989/NSGA-II
+* https://pypi.org/project/nsga2/
+** https://github.com/wreszelewski/nsga2
 
 ## References
 
