@@ -9,3 +9,7 @@ The implementation of NSGA-II [1] with Python:
 
 * https://github.com/ChengHust/NSGA-II
 * https://github.com/haris989/NSGA-II
+
+## References
+
+[1]. Deb K, Pratap A, Agarwal S, et al. A fast and elitist multiobjective genetic algorithm: NSGA-II. IEEE transactions on Evolutionary Computation, 2002, 6(2): 182-197.
